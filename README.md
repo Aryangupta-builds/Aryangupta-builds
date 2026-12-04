@@ -106,7 +106,7 @@ My first C programming project: a console-based Bank Management System. Built to
 
 **Free, private file transfer and migration between Windows PCs and Android phones.** Encrypted, direct over your own network, **no cloud, no account.**
 
-I just wanted a new laptop, so I built the app to move everything myself. 😅 It grew into a full Windows app plus an Android companion: laptop ↔ laptop, phone ↔ PC, phone → phone, plus app & driver updates, storage cleanup, folder sync and backups.
+I just wanted a new laptop, so I built the app to move everything myself. 😅 It grew into a full Windows app plus an Android companion: laptop ↔ laptop, phone ↔ PC, phone → phone, plus app & driver updates, storage cleanup and backups. The **folder sync** part comes from my other project, [PC Guardian](https://github.com/Aryangupta-builds/PC-Guardian). 🛡️
 
 🤖 **Vibe coded with** ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white)
 
@@ -192,11 +192,6 @@ MOVE IT was built by **vibe coding** with **Claude** and **ChatGPT**:
 - [x] Learn STL basics
 - [x] Build C++ projects
 - [x] Build a real-world app people can actually install (MOVE IT 🚀, vibe coded with Claude + ChatGPT)
-- [ ] Strengthen DSA (boss fight incoming)
-- [ ] Build more real-world projects
-- [ ] Learn web development
-- [ ] Build a personal portfolio (that is not just a TODO)
-- [ ] Contribute to open source
 
 ### 🗓️ Carrying into 2027
 
