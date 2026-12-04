@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:00C2FF,100:7B2FFF&height=230&section=header&text=ARYAN%20GUPTA&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=C%20%2F%20C%2B%2B%20Developer%20%E2%80%A2%20Tech%20Enthusiast%20%E2%80%A2%20Future%20Game%20Dev&descAlignY=60&descSize=18" width="100%" alt="Aryan Gupta"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00C2FF&center=true&vCenter=true&width=800&lines=%3E+Tech+is+not+a+hobby%2C+it's+an+obsession+%E2%9A%A1;%3E+Building+real+tools+in+C%2B%2B+%F0%9F%9B%A1%EF%B8%8F;%3E+Learning+Web+Development+%F0%9F%8C%90;%3E+Dreaming+of+building+my+own+game+worlds+%F0%9F%8E%AE;%3E+Fixing+one+bug%2C+creating+two+%F0%9F%90%9B;%3E+Learn.+Build.+Break.+Fix.+Repeat." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00C2FF&center=true&vCenter=true&width=800&lines=%3E+Tech+is+not+a+hobby%2C+it's+an+obsession+%E2%9A%A1;%3E+Building+real+tools+in+C%2B%2B+%F0%9F%9B%A1%EF%B8%8F;%3E+Shipped+MOVE+IT%3A+a+real+Windows+%2B+Android+app+%F0%9F%9A%80;%3E+Learning+Web+Development+%F0%9F%8C%90;%3E+Dreaming+of+building+my+own+game+worlds+%F0%9F%8E%AE;%3E+Fixing+one+bug%2C+creating+two+%F0%9F%90%9B;%3E+Learn.+Build.+Break.+Fix.+Repeat." alt="Typing animation"/>
 
 <br/><br/>
 
@@ -25,6 +25,8 @@ struct Developer {
     string education = "BCA @ Amity University Online";
     string focus     = "C / C++ • Problem Solving • Real-World Projects";
     string learning  = "Web Development (HTML) + DSA";
+    string shipped   = "MOVE IT: file transfer between Windows PCs & Android phones";
+    string vibeCoded = "MOVE IT, with Claude + ChatGPT 🤖";   // proudly
     string obsession = "Technology. All of it.";   // yes, even the boring parts
     string dream     = "Game Developer 🎮";   // long road ahead, loading... 37%
     string motto     = "Learn → Build → Break → Fix → Repeat";   // mostly the Break part
@@ -50,15 +52,18 @@ struct Developer {
 | Area | Focus |
 |---|---|
 | 🧠 **Core** | C, C++, OOP, STL, `std::filesystem`, `<chrono>` |
+| 🤖 **Vibe coding** | Building real apps with Claude + ChatGPT (MOVE IT) |
 | 🌐 **Now exploring** | Web Development, starting with HTML |
 | 📐 **Sharpening** | Data Structures & Algorithms, problem solving |
 | 🎮 **Long-term** | Game development |
 
 ---
 
-## 🛡️ Featured Projects
+## 🚀 Featured Projects
 
 <div align="center">
+
+<a href="https://github.com/Aryangupta-builds/Move-it"><img src="move-it-card.svg" width="450" alt="MOVE IT"/></a>
 
 [![PC Guardian](https://github-readme-stats.vercel.app/api/pin/?username=Aryangupta-builds&repo=PC-Guardian&theme=tokyonight&hide_border=true&show_owner=false)](https://github.com/Aryangupta-builds/PC-Guardian)
 [![Bank Management System](https://github-readme-stats.vercel.app/api/pin/?username=Aryangupta-builds&repo=bank-management-system-in-C-language&theme=tokyonight&hide_border=true&show_owner=false)](https://github.com/Aryangupta-builds/bank-management-system-in-C-language)
@@ -66,6 +71,27 @@ struct Developer {
 </div>
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🚀 MOVE IT
+`Windows` `Android` `Encrypted` `No Cloud` `Vibe coded`
+
+**Free, private file transfer and migration between Windows PCs and Android phones.** Encrypted, direct over your own network, **no cloud, no account.**
+
+I just wanted a new laptop, so I built the app to move everything myself. 😅 It grew into a full Windows app plus an Android companion: laptop ↔ laptop, phone ↔ PC, phone → phone, plus app & driver updates, storage cleanup, folder sync and backups.
+
+🤖 **Vibe coded with** ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white)
+
+*I brought the ideas, AI helped with the code, and I did the testing and debugging (lots of it).* 😄
+
+[![Download](https://img.shields.io/badge/%E2%AC%87%20Get-MOVE%20IT-00C2FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aryangupta-builds/Move-it/releases)
+[![Repo](https://img.shields.io/badge/View-Repo-7B2FFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aryangupta-builds/Move-it)
+
+🔥 *Latest and my biggest project so far*
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -92,11 +118,35 @@ A console banking system with account creation, balance management and validated
 
 ---
 
+## 🤖 Vibe Coding, Proudly
+
+```text
+I used to make fun of vibe coders.
+Then I decided to build an entire app.
+Suddenly, my opinions became... flexible.
+```
+
+MOVE IT was built by **vibe coding** with **Claude** and **ChatGPT**:
+
+| Who | What they did |
+|---|---|
+| 🧠 **Me** | Idea, design decisions, feature list, testing, and finding every bug |
+| 🤖 **Claude** | Helped write and fix code, explain errors, and plan features |
+| 💬 **ChatGPT** | Helped explore solutions, understand code, and work through problems |
+
+> Honest take: AI wrote a lot of the code, but turning an idea into a working app still took learning, debugging and patience. I am still learning, and MOVE IT is growing with me. 🌱
+
+![Claude](https://img.shields.io/badge/Built%20with-Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/Built%20with-ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white)
+
+---
+
 ## 🧭 Current Mission
 
 ```text
 [██████████] C & C++ fundamentals     ✔ done
 [██████████] OOP concepts             ✔ done
+[█████████░] MOVE IT (vibe coded)        ⚙ shipped, still polishing
 [████████░░] STL & real projects      ⚙ in progress
 [███░░░░░░░] Web development (HTML)   ⚙ just started (HTML, be gentle)
 [██░░░░░░░░] DSA & problem solving    ⚙ the final boss
@@ -105,18 +155,28 @@ A console banking system with account creation, balance management and validated
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 2026 Goals: Final Stretch
+
+> ⏳ It is **4 December**, so 2026 ends in about **27 days**. Time to check the scoreboard.
 
 - [x] Learn C
 - [x] Learn C++
 - [x] Learn OOP
 - [x] Learn STL basics
 - [x] Build C++ projects
+- [x] Build a real-world app people can actually install (MOVE IT 🚀, vibe coded with Claude + ChatGPT)
 - [ ] Strengthen DSA (boss fight incoming)
 - [ ] Build more real-world projects
 - [ ] Learn web development
 - [ ] Build a personal portfolio (that is not just a TODO)
 - [ ] Contribute to open source
+
+### 🗓️ Carrying into 2027
+
+- [ ] Strengthen DSA
+- [ ] Learn web development and build my portfolio
+- [ ] Contribute to open source
+- [ ] First real steps into game development 🎮
 
 ---
 
