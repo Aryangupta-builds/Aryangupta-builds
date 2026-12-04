@@ -65,7 +65,7 @@ struct Developer {
 
 <table>
 <tr>
-<td width="460" valign="top">
+<td width="33%" valign="top">
 <br/>
 📘 <a href="https://github.com/Aryangupta-builds/Move-it"><b>Move-it</b></a>
 <br/><br/>
@@ -74,11 +74,26 @@ Free, private file transfer and migration between Windows PCs and Android phones
 🔵 Windows · Android
 <br/><br/>
 </td>
+<td width="33%" valign="top">
+<br/>
+📘 <a href="https://github.com/Aryangupta-builds/PC-Guardian"><b>PC-Guardian</b></a>
+<br/><br/>
+A C++ based Smart File &amp; System Health Manager for organizing files and monitoring system health.
+<br/><br/>
+🔴 C++
+<br/><br/>
+</td>
+<td width="33%" valign="top">
+<br/>
+📘 <a href="https://github.com/Aryangupta-builds/bank-management-system-in-C-language"><b>bank-management-system-in-C-language</b></a>
+<br/><br/>
+My first C programming project: a console-based Bank Management System. Built to practice structures, file handling, and modular programming.
+<br/><br/>
+⚪ C
+<br/><br/>
+</td>
 </tr>
 </table>
-
-[![PC Guardian](https://github-readme-stats.vercel.app/api/pin/?username=Aryangupta-builds&repo=PC-Guardian&theme=tokyonight&hide_border=true&show_owner=false)](https://github.com/Aryangupta-builds/PC-Guardian)
-[![Bank Management System](https://github-readme-stats.vercel.app/api/pin/?username=Aryangupta-builds&repo=bank-management-system-in-C-language&theme=tokyonight&hide_border=true&show_owner=false)](https://github.com/Aryangupta-builds/bank-management-system-in-C-language)
 
 </div>
 
