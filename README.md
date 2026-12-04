@@ -63,7 +63,19 @@ struct Developer {
 
 <div align="center">
 
-<a href="https://github.com/Aryangupta-builds/Move-it"><img src="move-it-card.svg" width="450" alt="MOVE IT"/></a>
+<table>
+<tr>
+<td width="460" valign="top">
+<br/>
+📘 <a href="https://github.com/Aryangupta-builds/Move-it"><b>Move-it</b></a>
+<br/><br/>
+Free, private file transfer and migration between Windows PCs and Android phones. Encrypted, no cloud, no account.
+<br/><br/>
+🔵 Windows · Android
+<br/><br/>
+</td>
+</tr>
+</table>
 
 [![PC Guardian](https://github-readme-stats.vercel.app/api/pin/?username=Aryangupta-builds&repo=PC-Guardian&theme=tokyonight&hide_border=true&show_owner=false)](https://github.com/Aryangupta-builds/PC-Guardian)
 [![Bank Management System](https://github-readme-stats.vercel.app/api/pin/?username=Aryangupta-builds&repo=bank-management-system-in-C-language&theme=tokyonight&hide_border=true&show_owner=false)](https://github.com/Aryangupta-builds/bank-management-system-in-C-language)
